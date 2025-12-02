@@ -1,6 +1,6 @@
 class DataFetcher {
 
-    constructor(num = 20,) {
+    constructor(num = 1,) {
         this.num = num;
         this.offset = 0;
         this.ygoProDeckUrl = 'https://db.ygoprodeck.com/api/v7/cardinfo.php?num=' + this.num + '&offset=' + this.offset;
