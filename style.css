@@ -1,0 +1,37 @@
+body{
+    color: white;
+    display: flex;
+    background-color: black;
+    justify-content: center;
+}
+
+.div-yugioh {
+    background-image: url("https://external-preview.redd.it/made-a-yugioh-card-in-3d-ps1-style-v0-MmZ2N3B2dmJoNG1jMatDORwLwrtfAJuba3q0Bqwzt0Bs2EcDv8nDTXr0xYea.png?width=1080&crop=smart&format=pjpg&auto=webp&s=873aaece03e9b5a6e59a88ac16230b9817a60708");
+    background-position: center bottom;
+    background-size: cover;
+    margin: 20px;
+    border-radius: 15px;
+    color: white;
+    padding: 20px;
+    width: 500px;
+    height: auto;
+    display: flex;
+    flex-direction: column;   
+    align-items: center;
+    gap: 20px;          
+}
+
+
+.div-yugioh img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;        
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6); 
+    margin: 10px auto;          
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.div-yugioh img:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+}
